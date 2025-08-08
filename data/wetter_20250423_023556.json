@@ -1,0 +1,46 @@
+{
+    "coord": {
+        "lon": 10.4277,
+        "lat": 51.9043
+    },
+    "weather": [
+        {
+            "id": 804,
+            "main": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 9.2,
+        "feels_like": 9.2,
+        "temp_min": 8.23,
+        "temp_max": 9.95,
+        "pressure": 1018,
+        "humidity": 92,
+        "sea_level": 1018,
+        "grnd_level": 976
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 0.91,
+        "deg": 162,
+        "gust": 0.98
+    },
+    "clouds": {
+        "all": 100
+    },
+    "dt": 1745368408,
+    "sys": {
+        "type": 2,
+        "id": 2101657,
+        "country": "DE",
+        "sunrise": 1745381069,
+        "sunset": 1745432901
+    },
+    "timezone": 7200,
+    "id": 2918840,
+    "name": "Goslar",
+    "cod": 200
+}
